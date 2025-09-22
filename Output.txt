@@ -1,0 +1,8 @@
+CREATE TABLE StudentID (StudentID INT PRIMARY KEY, LastName VARCHAR(100) NOT NULL, FirstName VARCHAR(100) NOT NULL);
+CREATE TABLE Course (CourseEnd DATE NOT NULL, Course VARCHAR(100) PRIMARY KEY, CourseStart DATE NOT NULL);
+CREATE TABLE Candidate (Course VARCHAR(100), StudentID INT, Professor VARCHAR(100), PRIMARY KEY (StudentID,Course), FOREIGN KEY Course REFERENCES Course(Course), FOREIGN KEY StudentID REFERENCES StudentID(StudentID), FOREIGN KEY Professor REFERENCES Professor(Professor));
+CREATE TABLE 0 (Course VARCHAR(100), Professor VARCHAR(100), classRoom VARCHAR(100) NOT NULL, FOREIGN KEY Course REFERENCES Course(Course), FOREIGN KEY Professor REFERENCES Professor(Professor));
+CREATE TABLE Professor (ProfessorEmail VARCHAR(50) NOT NULL, Professor VARCHAR(100) PRIMARY KEY);
+
+
+"The given table is In 1NF"
